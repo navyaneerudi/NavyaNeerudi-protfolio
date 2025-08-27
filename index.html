@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navya Neerudi-Software Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#" class="logo">Portfolio</a>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="nav-links">
+                <a href="#Home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Hi, I'm Navya Neerudi</h1>
+            <p>Aspiring software engineer currently pursuing bachelor's Information Technology.</p>
+            <span><a href="Navya Resume1.docx" class="btn btn-primary" download>Download Resume</a></span>
+        </div>
+        <div class="hero-image">
+            <img src="b.jpg" alt="Professional developer standing in modern office holding laptop and smiling confidently" />
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h1>Who Am I?</h3>
+                <h3>Motivated and enthusiastic student of Bachelor of Technology specializing in Information Technology, with a strong foundation in software development. Experienced with various programming languages and environments. Seeking an internship opportunity to apply my technical knowledge and problem-solving skills in a practical environment and Aspiring software engineer currently pursuing bachelor's Information Technology.</h3>
+            </div>
+            <div class="about-image">
+                <img src="girl1.jpg" alt="Developer working at standing desk with multiple monitors showing code in a bright modern workspace" />
+            </div>
+        </div>
+    </section>
+
+    <section class="skills" id="skills">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-container">
+            <div class="skill-card">
+                <h3>Programming Languages</h3>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 85%;" data-skill-level="85%"></div>
+                </div>
+                <p>C, Java, Python</p>
+            </div>
+            <div class="skill-card">
+                <h3>Development Tools</h3>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 80%;" data-skill-level="80%"></div>
+                </div>
+                <p>Visual Studio Code, Google Colab, Power BI</p>
+            </div>
+            <div class="skill-card">
+                <h3>Frontend Development</h3>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 75%;" data-skill-level="75%"></div>
+                </div>
+                <p>HTML/CSS, JavaScript</p>
+            </div>
+            <div class="skill-card">
+                <h3>Database Management</h3>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 85%;" data-skill-level="85%"></div>
+                </div>
+                <p>MySQL</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-container">
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4a893eae-9b08-44e5-8acf-637d05d1c438.png" alt="Automatic plant irrigation system" />
+                </div>
+                <div class="project-info">
+                    <h3>Automatic Plant Irrigation</h3>
+                    
+                    <div class="project-tags">
+                        <span class="tag">IoT</span>
+                        <span class="tag">Moisture Sensor</span>
+                    </div>
+                    <p>Designed and developed an IoT-based irrigation system that automates water delivery based on real-time soil moisture readings. Utilized sensors and microcontrollers to control water flow without human intervention, resulting in optimized water usage and reduced labor.</p>
+                    
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://empmonitor.com/blog/wp-content/uploads/2023/12/What-is-a-daily-tasks-tracker-its-benefits-1024x576.webp" alt="Online internship tracker dashboard" />
+                </div>
+                <div class="project-info">
+                    <h3>Online Internship Tracker</h3>
+                    <div class="project-tags">
+                        <span class="tag">Django</span>
+                        <span class="tag">HTML</span>
+                        <span class="tag">Bootstrap</span>
+                        <span class="tag">Python</span>
+                    </div>
+                    <p>Built a full-stack internship management system with role-based access for interns, mentors, and admins. Enabled interns to submit daily logs and receive mentor feedback with secure authentication and automated progress tracking.</p>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <div class="contact-info-item">
+                    <i>📧</i>
+                    <span>228R1A1239@gmail.com</span>
+                </div>
+                <div class="contact-info-item">
+                    <i>📱</i>
+                    <span>+91 8185077612</span>
+                </div>
+                
+            </div>
+            <div class="contact-form">
+                <h3>Send Me a Message</h3>
+                <form>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" placeholder="Your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="Your email">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" placeholder="Your message"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com/navyaneerudi">GitHub</a>
+            <a href="https://www.linkedin.com/in/navya-neerudi-40696032a/">LinkedIn</a>
+        </div>
+        <p>© 2025 Navya Neerudi.</p>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                window.scrollTo({
+                    top: targetElement.offsetTop - 80,
+                    behavior: 'smooth'
+                });
+
+                // Close mobile menu if open
+                document.querySelector('.nav-links').classList.remove('active');
+            });
+        });
+
+        // Intersection Observer for scroll animations
+        const sections = document.querySelectorAll('section');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+
+        // Form submission
+        const form = document.querySelector('form');
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! I will get back to you soon.');
+            form.reset();
+        });
+    </script>
+</body>
+</html>
+
